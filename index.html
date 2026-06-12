@@ -1,0 +1,533 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Velora — Digital Intelligence for Brand Growth</title>
+  <meta name="description" content="Velora is a digital intelligence entity that builds websites, grows social media, automates business, and scales brands." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Sora:wght@100;200;300;400;600;700;800&family=Inter:wght@300;400;500&family=JetBrains+Mono:wght@300;400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- ═══ CUSTOM CURSOR ═══ -->
+  <div id="cursor-glow"></div>
+  <div id="cursor-dot"></div>
+
+  <!-- ═══ INTRO SCREEN ═══ -->
+  <div id="intro-screen">
+    <canvas id="intro-canvas"></canvas>
+    <div id="intro-content">
+      <div id="intro-status-bar">
+        <span class="status-dot"></span>
+        <span id="intro-status-text">SYSTEM BOOT</span>
+      </div>
+      <div id="intro-text-wrap">
+        <div id="intro-line-1" class="intro-typed"></div>
+        <div id="intro-line-2" class="intro-typed intro-typed--large"></div>
+        <div id="intro-line-3" class="intro-typed intro-typed--sub"></div>
+      </div>
+      <button id="intro-enter-btn">
+        <span class="enter-btn-text">ENTER</span>
+        <span class="enter-btn-glow"></span>
+      </button>
+    </div>
+    <div id="intro-scanline"></div>
+  </div>
+
+  <!-- ═══ EASTER EGG OVERLAY ═══ -->
+  <div id="easter-egg-overlay">
+    <div id="ee-glitch-bg"></div>
+    <div id="ee-content">
+      <div id="ee-orb-mini"></div>
+      <div id="ee-status">
+        <span class="status-dot status-dot--active"></span>
+        VELORA ONLINE
+      </div>
+      <div id="ee-message">You found me.<br/><em>Most people never do.</em></div>
+      <div id="ee-subtext">You're exactly the kind of person I was built for.</div>
+      <button id="ee-close">CONTINUE →</button>
+    </div>
+  </div>
+
+  <!-- ═══ MAIN SITE ═══ -->
+  <div id="main-site">
+
+    <!-- NAV -->
+    <nav id="navbar">
+      <div class="nav-inner">
+        <a href="#hero" class="nav-logo" id="nav-logo">
+          <div class="logo-mark">V</div>
+          <span>VELORA</span>
+        </a>
+        <ul class="nav-links" id="nav-links">
+          <li><a href="#capabilities" class="nav-link">Capabilities</a></li>
+          <li><a href="#missions" class="nav-link">Missions</a></li>
+          <li><a href="#why-velora" class="nav-link">Why Velora</a></li>
+          <li><a href="architects.html" class="nav-link">Architects</a></li>
+          <li><a href="#contact" class="nav-link">Investment</a></li>
+        </ul>
+        <a href="#contact" class="btn-nav" id="nav-cta">Start Your Mission</a>
+        <button class="hamburger" id="hamburger" aria-label="Open menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </nav>
+
+    <!-- MOBILE MENU -->
+    <div class="mobile-menu" id="mobile-menu">
+      <a href="#capabilities" class="mob-link">Capabilities</a>
+      <a href="#missions" class="mob-link">Missions</a>
+      <a href="#why-velora" class="mob-link">Why Velora</a>
+      <a href="architects.html" class="mob-link">Architects</a>
+      <a href="#contact" class="mob-link">Investment</a>
+      <a href="#contact" class="mob-link mob-cta">Start Your Mission</a>
+    </div>
+
+    <!-- HERO -->
+    <section id="hero">
+      <canvas id="particle-canvas"></canvas>
+
+      <!-- 3D Floating Geometric Shapes -->
+      <div class="geo-shapes" aria-hidden="true">
+        <div class="geo geo-cube" id="geo-cube-1">
+          <div class="cube-face cube-front"></div>
+          <div class="cube-face cube-back"></div>
+          <div class="cube-face cube-left"></div>
+          <div class="cube-face cube-right"></div>
+          <div class="cube-face cube-top"></div>
+          <div class="cube-face cube-bottom"></div>
+        </div>
+        <div class="geo geo-pyramid" id="geo-pyramid-1">
+          <div class="pyramid-face pf-1"></div>
+          <div class="pyramid-face pf-2"></div>
+          <div class="pyramid-face pf-3"></div>
+          <div class="pyramid-face pf-4"></div>
+        </div>
+        <div class="geo geo-octahedron" id="geo-oct-1">
+          <div class="oct-face of-1"></div>
+          <div class="oct-face of-2"></div>
+          <div class="oct-face of-3"></div>
+          <div class="oct-face of-4"></div>
+        </div>
+        <div class="geo geo-ring" id="geo-ring-1"></div>
+        <div class="geo geo-ring geo-ring--sm" id="geo-ring-2"></div>
+        <div class="geo geo-diamond" id="geo-diamond-1"></div>
+      </div>
+      <div class="hero-orb-container">
+        <div id="hero-orb">
+          <div class="orb-ring orb-ring-1"></div>
+          <div class="orb-ring orb-ring-2"></div>
+          <div class="orb-ring orb-ring-3"></div>
+          <div class="orb-core">
+            <div class="orb-inner-glow"></div>
+            <svg class="orb-svg" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+              <defs>
+                <radialGradient id="orbGrad" cx="35%" cy="35%" r="65%">
+                  <stop offset="0%" stop-color="#c084fc"/>
+                  <stop offset="50%" stop-color="#7c3aed"/>
+                  <stop offset="100%" stop-color="#0B0B0F"/>
+                </radialGradient>
+              </defs>
+              <circle cx="50" cy="50" r="48" fill="url(#orbGrad)" opacity="0.9"/>
+              <circle cx="35" cy="38" r="6" fill="rgba(0,255,255,0.6)" />
+              <circle cx="62" cy="44" r="4" fill="rgba(168,85,247,0.8)" />
+              <circle cx="50" cy="62" r="5" fill="rgba(0,255,255,0.5)" />
+              <path d="M 30 50 Q 50 30 70 50 Q 50 70 30 50" fill="none" stroke="rgba(0,255,255,0.3)" stroke-width="1"/>
+              <path d="M 20 50 Q 50 20 80 50 Q 50 80 20 50" fill="none" stroke="rgba(168,85,247,0.2)" stroke-width="0.8"/>
+            </svg>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-content">
+        <div class="hero-eyebrow" id="hero-eyebrow">
+          <span class="status-dot status-dot--active"></span>
+          Digital Intelligence · Online
+        </div>
+        <h1 class="hero-title">
+          <span class="hero-title-line">Your Brand Has Potential.</span>
+          <span class="hero-title-line hero-title-accent">Velora Unlocks It.</span>
+        </h1>
+        <p class="hero-sub">Websites.&nbsp; Social Media.&nbsp; AI Automation.&nbsp; Growth.</p>
+        <div class="hero-actions">
+          <a href="#contact" class="btn-primary" id="hero-cta">Transmit Your Mission</a>
+          <a href="#capabilities" class="btn-ghost">Explore Capabilities</a>
+        </div>
+      </div>
+
+      <div class="hero-scroll-hint">
+        <div class="scroll-pulse"></div>
+        <span>Scroll to explore</span>
+      </div>
+    </section>
+
+    <!-- MEET VELORA -->
+    <section id="meet-velora">
+      <div class="container">
+        <div class="meet-velora-grid">
+          <div class="meet-left" data-reveal>
+            <p class="eyebrow">Initializing Entity</p>
+            <h2>Meet <em>Velora</em></h2>
+            <p class="body-text">A digital intelligence built to help brands thrive in the modern internet. Not just another agency. Not just another freelancer.</p>
+            <p class="body-text">Velora processes your brand's potential, identifies growth vectors, and executes — across design, content, automation, and scale.</p>
+            <div class="meet-stats">
+              <div class="meet-stat">
+                <span class="meet-stat-num" data-count="120">0</span><span>+</span>
+                <span class="meet-stat-label">Missions Completed</span>
+              </div>
+              <div class="meet-stat-divider"></div>
+              <div class="meet-stat">
+                <span class="meet-stat-num" data-count="98">0</span><span>%</span>
+                <span class="meet-stat-label">Partner Satisfaction</span>
+              </div>
+              <div class="meet-stat-divider"></div>
+              <div class="meet-stat">
+                <span class="meet-stat-num" data-count="4">0</span><span>x</span>
+                <span class="meet-stat-label">Average Growth</span>
+              </div>
+            </div>
+          </div>
+          <div class="meet-right" data-reveal>
+            <div class="avatar-container" id="velora-avatar">
+              <div class="avatar-orb">
+                <div class="avatar-ring av-ring-1"></div>
+                <div class="avatar-ring av-ring-2"></div>
+                <div class="avatar-core">
+                  <div class="avatar-eye-left"></div>
+                  <div class="avatar-eye-right"></div>
+                  <div class="avatar-mouth"></div>
+                </div>
+                <div class="avatar-particles" id="avatar-particles"></div>
+              </div>
+              <div class="avatar-speech" id="avatar-speech">
+                <span id="avatar-speech-text">Hover to interact.</span>
+              </div>
+              <div class="avatar-hint">[ hover me ]</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CAPABILITIES -->
+    <section id="capabilities">
+      <div class="container">
+        <div class="section-header" data-reveal>
+          <p class="eyebrow">What Velora Can Do</p>
+          <h2>Core <em>Capabilities</em></h2>
+        </div>
+        <div class="capabilities-grid">
+
+          <div class="cap-card" id="cap-create" data-reveal data-reveal-delay="0">
+            <div class="cap-number">01</div>
+            <div class="cap-icon">
+              <svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <rect x="4" y="4" width="32" height="24" rx="3" stroke="currentColor" stroke-width="1.5"/>
+                <path d="M4 30h32" stroke="currentColor" stroke-width="1.5"/>
+                <circle cx="20" cy="36" r="2" fill="currentColor" opacity="0.5"/>
+                <path d="M13 15l4 4 10-8" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <h3>Create</h3>
+            <p>Websites that convert. Precision-built for performance, aesthetics, and results. From landing pages to full platforms.</p>
+            <div class="cap-tag">Web Design &amp; Dev</div>
+          </div>
+
+          <div class="cap-card" id="cap-amplify" data-reveal data-reveal-delay="80">
+            <div class="cap-number">02</div>
+            <div class="cap-icon">
+              <svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M8 28l8-10 6 6 10-14" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                <circle cx="32" cy="10" r="4" stroke="currentColor" stroke-width="1.5"/>
+                <path d="M2 32h36" stroke="currentColor" stroke-width="1" opacity="0.3"/>
+              </svg>
+            </div>
+            <h3>Amplify</h3>
+            <p>Social media growth engineered systematically. Content strategy, audience building, and engagement that compounds.</p>
+            <div class="cap-tag">Social Growth</div>
+          </div>
+
+          <div class="cap-card" id="cap-automate" data-reveal data-reveal-delay="160">
+            <div class="cap-number">03</div>
+            <div class="cap-icon">
+              <svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <circle cx="20" cy="20" r="6" stroke="currentColor" stroke-width="1.5"/>
+                <circle cx="6" cy="12" r="3" stroke="currentColor" stroke-width="1.5"/>
+                <circle cx="34" cy="12" r="3" stroke="currentColor" stroke-width="1.5"/>
+                <circle cx="6" cy="28" r="3" stroke="currentColor" stroke-width="1.5"/>
+                <circle cx="34" cy="28" r="3" stroke="currentColor" stroke-width="1.5"/>
+                <path d="M9 13l8 5M23 22l8 5M9 27l8-5M23 18l8-5" stroke="currentColor" stroke-width="1" opacity="0.5"/>
+              </svg>
+            </div>
+            <h3>Automate</h3>
+            <p>AI systems and workflows that eliminate repetition. CRM automation, lead nurturing, chatbots, and smart pipelines.</p>
+            <div class="cap-tag">AI & Automation</div>
+          </div>
+
+          <div class="cap-card" id="cap-scale" data-reveal data-reveal-delay="240">
+            <div class="cap-number">04</div>
+            <div class="cap-icon">
+              <svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M4 36V20l8-8 8 6 10-14 6 6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                <path d="M30 10h6v6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <h3>Scale</h3>
+            <p>Marketing and lead generation that turns clicks into customers. Paid ads, SEO, funnels, and conversion systems.</p>
+            <div class="cap-tag">Growth Marketing</div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- MISSIONS -->
+    <section id="missions">
+      <div class="container">
+        <div class="section-header" data-reveal>
+          <p class="eyebrow">Proof of Work</p>
+          <h2>Missions <em>Completed</em></h2>
+        </div>
+        <div class="missions-grid">
+
+          <div class="mission-card" id="mission-alpha" data-reveal>
+            <div class="mission-img-wrap">
+              <img src="mission_alpha.png" alt="Mission Alpha — Restaurant Growth" />
+              <div class="mission-img-overlay"></div>
+            </div>
+            <div class="mission-body">
+              <div class="mission-label">
+                <span class="mission-dot"></span>
+                Mission Alpha
+              </div>
+              <h3>Restaurant Growth</h3>
+              <p>Full digital overhaul — website, social media strategy, and automated reservation system. Revenue increased 3.2× in 4 months.</p>
+              <div class="mission-tags">
+                <span>Web</span><span>Social</span><span>Automation</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="mission-card" id="mission-nova" data-reveal data-reveal-delay="100">
+            <div class="mission-img-wrap">
+              <img src="mission_nova.png" alt="Mission Nova — Brand Launch" />
+              <div class="mission-img-overlay"></div>
+            </div>
+            <div class="mission-body">
+              <div class="mission-label">
+                <span class="mission-dot"></span>
+                Mission Nova
+              </div>
+              <h3>Brand Launch</h3>
+              <p>Zero-to-launch brand identity and digital presence. Built the logo, website, and social channels. 12k followers in 60 days.</p>
+              <div class="mission-tags">
+                <span>Branding</span><span>Web</span><span>Social</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="mission-card" id="mission-orbit" data-reveal data-reveal-delay="200">
+            <div class="mission-img-wrap">
+              <img src="mission_orbit.png" alt="Mission Orbit — Website Redesign" />
+              <div class="mission-img-overlay"></div>
+            </div>
+            <div class="mission-body">
+              <div class="mission-label">
+                <span class="mission-dot"></span>
+                Mission Orbit
+              </div>
+              <h3>Website Redesign</h3>
+              <p>Complete site rebuild from legacy to high-performance. Conversion rate jumped from 1.2% to 6.8%. Bounce rate dropped 55%.</p>
+              <div class="mission-tags">
+                <span>Web</span><span>CRO</span><span>Performance</span>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- WHY VELORA -->
+    <section id="why-velora">
+      <div class="container">
+        <div class="why-grid">
+          <div class="why-left" data-reveal>
+            <p class="eyebrow">The Difference</p>
+            <h2>Why <em>Velora?</em></h2>
+          </div>
+          <div class="why-right">
+            <div class="why-item" data-reveal data-reveal-delay="0">
+              <div class="why-icon">◈</div>
+              <div>
+                <h3>Not an agency. Not a freelancer.</h3>
+                <p>A dedicated growth partner that thinks in systems and executes like a team — without the overhead.</p>
+              </div>
+            </div>
+            <div class="why-item" data-reveal data-reveal-delay="80">
+              <div class="why-icon">◈</div>
+              <div>
+                <h3>AI-augmented, human-crafted.</h3>
+                <p>Every output combines AI precision with creative judgment. Faster, smarter, better than doing it alone.</p>
+              </div>
+            </div>
+            <div class="why-item" data-reveal data-reveal-delay="160">
+              <div class="why-icon">◈</div>
+              <div>
+                <h3>Results are the only metric.</h3>
+                <p>Velora doesn't deliver deliverables. It delivers outcomes — traffic, leads, conversions, growth.</p>
+              </div>
+            </div>
+            <div class="why-item" data-reveal data-reveal-delay="240">
+              <div class="why-icon">◈</div>
+              <div>
+                <h3>Built for the modern internet.</h3>
+                <p>Social algorithms, AI search, short-form video, automation — Velora operates natively in 2025's landscape.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- AI ASSISTANT DEMO -->
+    <section id="ai-demo">
+      <div class="container">
+        <div class="ai-demo-inner" data-reveal>
+          <p class="eyebrow">Intelligence Interface</p>
+          <h2>Ask Velora <em>Anything</em></h2>
+          <p class="body-text ai-demo-sub">Type a question below and experience what it's like to work with a digital intelligence.</p>
+          <div class="ai-terminal" id="ai-terminal">
+            <div class="terminal-header">
+              <div class="terminal-dots">
+                <span class="t-dot t-red"></span>
+                <span class="t-dot t-yellow"></span>
+                <span class="t-dot t-green"></span>
+              </div>
+              <span class="terminal-title">velora.ai — intelligence terminal</span>
+            </div>
+            <div class="terminal-body" id="terminal-body">
+              <div class="terminal-line">
+                <span class="t-prompt">VELORA &gt;</span>
+                <span class="t-text"> Online and ready. Ask me anything about your brand.</span>
+              </div>
+            </div>
+            <div class="terminal-input-wrap">
+              <span class="t-prompt">YOU &gt;</span>
+              <input type="text" id="terminal-input" class="terminal-input" placeholder="What can you do for my business?" autocomplete="off" spellcheck="false" />
+              <button id="terminal-send" class="terminal-send">↵</button>
+            </div>
+          </div>
+          <p class="ai-hint">💡 Try: "How do I grow my social media?" or "Build me a funnel"</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact">
+      <div class="container">
+        <div class="contact-inner">
+          <div class="contact-left" data-reveal>
+            <p class="eyebrow">Begin Transmission</p>
+            <h2>Transmit Your <em>Mission</em></h2>
+            <p class="body-text">Tell Velora what you need. A partner will process your mission and respond within 24 hours.</p>
+            <div class="contact-meta">
+              <div class="contact-meta-item">
+                <span class="status-dot status-dot--active"></span>
+                Currently accepting new missions
+              </div>
+              <div class="contact-meta-item">
+                <span class="c-icon">⚡</span>
+                Response within 24 hours
+              </div>
+              <div class="contact-meta-item">
+                <span class="c-icon">🔒</span>
+                All transmissions encrypted
+              </div>
+            </div>
+          </div>
+          <div class="contact-right" data-reveal>
+            <form class="mission-form" id="mission-form" novalidate>
+              <div class="form-group">
+                <label for="f-name">Name</label>
+                <input type="text" id="f-name" name="name" placeholder="Your name" required />
+              </div>
+              <div class="form-group">
+                <label for="f-company">Company</label>
+                <input type="text" id="f-company" name="company" placeholder="Your brand or company" />
+              </div>
+              <div class="form-group">
+                <label for="f-goal">Mission Goal</label>
+                <input type="text" id="f-goal" name="goal" placeholder="What do you want to achieve?" required />
+              </div>
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="f-budget">Investment Range</label>
+                  <select id="f-budget" name="budget">
+                    <option value="">Select range</option>
+                    <option>Under $1,000</option>
+                    <option>$1,000 – $5,000</option>
+                    <option>$5,000 – $15,000</option>
+                    <option>$15,000+</option>
+                  </select>
+                </div>
+                <div class="form-group">
+                  <label for="f-deadline">Deadline</label>
+                  <input type="text" id="f-deadline" name="deadline" placeholder="ASAP / In 3 months…" />
+                </div>
+              </div>
+              <button type="submit" class="btn-submit" id="submit-btn">
+                <span id="submit-text">SEND TO VELORA</span>
+                <div id="submit-spinner" class="btn-spinner" hidden></div>
+              </button>
+            </form>
+            <div id="form-success" hidden>
+              <div class="success-orb"></div>
+              <h3>Mission Received.</h3>
+              <p>Velora will process your transmission and respond within 24 hours.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer id="footer">
+      <div class="container">
+        <div class="footer-inner">
+          <div class="footer-brand">
+            <div class="nav-logo">
+              <div class="logo-mark">V</div>
+              <span>VELORA</span>
+            </div>
+            <p>Digital intelligence.<br />Built for your growth.</p>
+          </div>
+          <div class="footer-links">
+            <a href="#capabilities">Capabilities</a>
+            <a href="#missions">Missions</a>
+            <a href="#why-velora">Why Velora</a>
+            <a href="architects.html">The Architects</a>
+            <a href="#contact">Start Mission</a>
+          </div>
+          <div class="footer-easter">
+            <p class="footer-hint">[ Secret: type <kbd>velora</kbd> anywhere ]</p>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <p>© 2026 Velora. All rights reserved.</p>
+          <div class="footer-status">
+            <span class="status-dot status-dot--active"></span>
+            All systems operational
+          </div>
+        </div>
+      </div>
+    </footer>
+
+  </div><!-- /main-site -->
+
+  <script src="main.js"></script>
+</body>
+</html>

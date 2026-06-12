@@ -1,0 +1,405 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Velora — The Architects</title>
+  <meta name="description" content="Meet the architects behind Velora — the engineers, designers, and strategists who power the digital intelligence." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Sora:wght@100;200;300;400;600;700;800&family=Inter:wght@300;400;500&family=JetBrains+Mono:wght@300;400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="architects.css" />
+</head>
+<body>
+
+  <!-- CUSTOM CURSOR -->
+  <div id="cursor-glow"></div>
+  <div id="cursor-dot"></div>
+
+  <!-- NAV -->
+  <nav id="navbar" class="scrolled">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-logo" id="nav-logo">
+        <div class="logo-mark">V</div>
+        <span>VELORA</span>
+      </a>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="index.html#capabilities" class="nav-link">Capabilities</a></li>
+        <li><a href="index.html#missions" class="nav-link">Missions</a></li>
+        <li><a href="index.html#why-velora" class="nav-link">Why Velora</a></li>
+        <li><a href="architects.html" class="nav-link active">Architects</a></li>
+        <li><a href="index.html#contact" class="nav-link">Investment</a></li>
+      </ul>
+      <a href="index.html#contact" class="btn-nav" id="nav-cta">Start Your Mission</a>
+      <button class="hamburger" id="hamburger" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- MOBILE MENU -->
+  <div class="mobile-menu" id="mobile-menu">
+    <a href="index.html#capabilities" class="mob-link">Capabilities</a>
+    <a href="index.html#missions" class="mob-link">Missions</a>
+    <a href="index.html#why-velora" class="mob-link">Why Velora</a>
+    <a href="architects.html" class="mob-link">Architects</a>
+    <a href="index.html#contact" class="mob-link">Investment</a>
+    <a href="index.html#contact" class="mob-link mob-cta">Start Your Mission</a>
+  </div>
+
+  <!-- HERO -->
+  <section class="arch-hero">
+    <canvas id="arch-particle-canvas"></canvas>
+
+    <!-- 3D floating shapes -->
+    <div class="geo-shapes" aria-hidden="true">
+      <div class="geo geo-cube" style="top:15%;left:8%;animation-delay:-3s;">
+        <div class="cube-face cube-front"></div><div class="cube-face cube-back"></div>
+        <div class="cube-face cube-left"></div><div class="cube-face cube-right"></div>
+        <div class="cube-face cube-top"></div><div class="cube-face cube-bottom"></div>
+      </div>
+      <div class="geo geo-ring" style="bottom:20%;right:12%;"></div>
+      <div class="geo geo-diamond" style="top:25%;right:6%;animation-delay:-5s;"></div>
+    </div>
+
+    <div class="arch-hero-content">
+      <div class="arch-hero-eyebrow">
+        <span class="status-dot status-dot--active"></span>
+        <span>PERSONNEL FILES</span>
+      </div>
+      <h1>The <em>Architects</em></h1>
+      <p>Behind every digital intelligence is a team of extraordinary humans.<br />These are the minds that power Velora.</p>
+    </div>
+  </section>
+
+  <!-- TEAM GRID -->
+  <section class="arch-team-section">
+    <div class="container">
+
+      <div class="arch-team-grid">
+
+        <!-- ARCHITECT 1 — FOUNDER -->
+        <div class="arch-card arch-card--founder" data-reveal>
+          <div class="arch-card-3d">
+            <div class="arch-card-front">
+              <div class="arch-img-wrap">
+                <img src="rohan.png" alt="Rohan" />
+                <div class="arch-img-overlay"></div>
+                <div class="arch-status-badge">
+                  <span class="status-dot status-dot--active"></span>
+                  ONLINE
+                </div>
+                <div class="arch-founder-tag">FOUNDER</div>
+              </div>
+              <div class="arch-info">
+                <div class="arch-code">ARCH–001</div>
+                <h3>Rohan</h3>
+                <p class="arch-role">Founder · Lead Developer</p>
+                <p class="arch-bio">The mind behind Velora. Rohan architects the systems, designs the experiences, and drives every mission from concept to launch.</p>
+                <div class="arch-skills">
+                  <div class="skill-bar">
+                    <span class="skill-label">Full-Stack Dev</span>
+                    <div class="skill-track"><div class="skill-fill" data-width="96"></div></div>
+                  </div>
+                  <div class="skill-bar">
+                    <span class="skill-label">AI & Automation</span>
+                    <div class="skill-track"><div class="skill-fill" data-width="93"></div></div>
+                  </div>
+                  <div class="skill-bar">
+                    <span class="skill-label">Growth Strategy</span>
+                    <div class="skill-track"><div class="skill-fill" data-width="90"></div></div>
+                  </div>
+                </div>
+                <div class="arch-tags">
+                  <span>React</span><span>Node</span><span>Python</span><span>AI</span><span>AWS</span>
+                </div>
+                <div class="arch-flip-hint">[ click to flip ]</div>
+              </div>
+            </div>
+            <div class="arch-card-back">
+              <div class="back-terminal">
+                <div class="back-term-header">
+                  <span class="t-dot t-red"></span>
+                  <span class="t-dot t-yellow"></span>
+                  <span class="t-dot t-green"></span>
+                  <span class="back-term-title">rohan.profile</span>
+                </div>
+                <div class="back-term-body">
+                  <p><span class="tc">const</span> rohan = {</p>
+                  <p>&nbsp;&nbsp;role: <span class="ts">"Founder &amp; Lead Developer"</span>,</p>
+                  <p>&nbsp;&nbsp;missions: <span class="tn">120</span>,</p>
+                  <p>&nbsp;&nbsp;stack: [<span class="ts">"React"</span>, <span class="ts">"Node"</span>, <span class="ts">"Python"</span>, <span class="ts">"AI"</span>],</p>
+                  <p>&nbsp;&nbsp;superpower: <span class="ts">"Building the future at 3am"</span>,</p>
+                  <p>&nbsp;&nbsp;philosophy: <span class="ts">"Ship fast, iterate faster"</span>,</p>
+                  <p>&nbsp;&nbsp;status: <span class="ts">"Always building"</span></p>
+                  <p>};</p>
+                </div>
+              </div>
+              <div class="back-links">
+                <a href="#" class="back-link">GitHub ↗</a>
+                <a href="#" class="back-link">LinkedIn ↗</a>
+                <a href="#" class="back-link">Portfolio ↗</a>
+              </div>
+              <div class="arch-flip-hint">[ click to flip back ]</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- ARCHITECT 2 -->
+        <div class="arch-card" data-reveal data-reveal-delay="100">
+          <div class="arch-card-3d">
+            <div class="arch-card-front">
+              <div class="arch-img-wrap">
+                <div class="arch-img-placeholder">
+                  <span class="arch-initials">SK</span>
+                  <div class="arch-img-particles"></div>
+                </div>
+                <div class="arch-img-overlay"></div>
+                <div class="arch-status-badge">
+                  <span class="status-dot status-dot--active"></span>
+                  ONLINE
+                </div>
+              </div>
+              <div class="arch-info">
+                <div class="arch-code">ARCH–002</div>
+                <h3>Sarah Kim</h3>
+                <p class="arch-role">Creative Director · UI/UX Architect</p>
+                <p class="arch-bio">Sarah transforms complex data into beautiful experiences. Every pixel in Velora's universe flows through her design vision.</p>
+                <div class="arch-skills">
+                  <div class="skill-bar">
+                    <span class="skill-label">UI / UX Design</span>
+                    <div class="skill-track"><div class="skill-fill" data-width="97"></div></div>
+                  </div>
+                  <div class="skill-bar">
+                    <span class="skill-label">Motion Design</span>
+                    <div class="skill-track"><div class="skill-fill" data-width="90"></div></div>
+                  </div>
+                  <div class="skill-bar">
+                    <span class="skill-label">Brand Strategy</span>
+                    <div class="skill-track"><div class="skill-fill" data-width="85"></div></div>
+                  </div>
+                </div>
+                <div class="arch-tags">
+                  <span>Figma</span><span>After Effects</span><span>CSS</span><span>3D</span>
+                </div>
+                <div class="arch-flip-hint">[ click to flip ]</div>
+              </div>
+            </div>
+            <div class="arch-card-back">
+              <div class="back-terminal">
+                <div class="back-term-header">
+                  <span class="t-dot t-red"></span>
+                  <span class="t-dot t-yellow"></span>
+                  <span class="t-dot t-green"></span>
+                  <span class="back-term-title">sarah.profile</span>
+                </div>
+                <div class="back-term-body">
+                  <p><span class="tc">const</span> sarah = {</p>
+                  <p>&nbsp;&nbsp;missions: <span class="tn">39</span>,</p>
+                  <p>&nbsp;&nbsp;specialty: <span class="ts">"visual systems"</span>,</p>
+                  <p>&nbsp;&nbsp;tools: [<span class="ts">"Figma"</span>, <span class="ts">"Framer"</span>, <span class="ts">"Blender"</span>],</p>
+                  <p>&nbsp;&nbsp;superpower: <span class="ts">"Making complex things feel simple"</span>,</p>
+                  <p>&nbsp;&nbsp;obsession: <span class="ts">"Perfectly aligned grids"</span>,</p>
+                  <p>&nbsp;&nbsp;status: <span class="ts">"Designing the invisible"</span></p>
+                  <p>};</p>
+                </div>
+              </div>
+              <div class="back-links">
+                <a href="#" class="back-link">Dribbble ↗</a>
+                <a href="#" class="back-link">LinkedIn ↗</a>
+                <a href="#" class="back-link">Behance ↗</a>
+              </div>
+              <div class="arch-flip-hint">[ click to flip back ]</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- ARCHITECT 3 -->
+        <div class="arch-card" data-reveal data-reveal-delay="200">
+          <div class="arch-card-3d">
+            <div class="arch-card-front">
+              <div class="arch-img-wrap">
+                <div class="arch-img-placeholder arch-img-placeholder--cyan">
+                  <span class="arch-initials">MJ</span>
+                  <div class="arch-img-particles"></div>
+                </div>
+                <div class="arch-img-overlay"></div>
+                <div class="arch-status-badge">
+                  <span class="status-dot status-dot--active"></span>
+                  ONLINE
+                </div>
+              </div>
+              <div class="arch-info">
+                <div class="arch-code">ARCH–003</div>
+                <h3>Marcus Johnson</h3>
+                <p class="arch-role">Growth Engineer · AI Strategist</p>
+                <p class="arch-bio">Marcus builds the growth engines — ad funnels, SEO systems, and AI-powered marketing pipelines that scale brands exponentially.</p>
+                <div class="arch-skills">
+                  <div class="skill-bar">
+                    <span class="skill-label">Growth Hacking</span>
+                    <div class="skill-track"><div class="skill-fill" data-width="94"></div></div>
+                  </div>
+                  <div class="skill-bar">
+                    <span class="skill-label">AI Automation</span>
+                    <div class="skill-track"><div class="skill-fill" data-width="91"></div></div>
+                  </div>
+                  <div class="skill-bar">
+                    <span class="skill-label">Data Analytics</span>
+                    <div class="skill-track"><div class="skill-fill" data-width="87"></div></div>
+                  </div>
+                </div>
+                <div class="arch-tags">
+                  <span>Ads</span><span>SEO</span><span>Analytics</span><span>GPT</span>
+                </div>
+                <div class="arch-flip-hint">[ click to flip ]</div>
+              </div>
+            </div>
+            <div class="arch-card-back">
+              <div class="back-terminal">
+                <div class="back-term-header">
+                  <span class="t-dot t-red"></span>
+                  <span class="t-dot t-yellow"></span>
+                  <span class="t-dot t-green"></span>
+                  <span class="back-term-title">marcus.profile</span>
+                </div>
+                <div class="back-term-body">
+                  <p><span class="tc">const</span> marcus = {</p>
+                  <p>&nbsp;&nbsp;missions: <span class="tn">52</span>,</p>
+                  <p>&nbsp;&nbsp;specialty: <span class="ts">"growth engineering"</span>,</p>
+                  <p>&nbsp;&nbsp;weapons: [<span class="ts">"Meta Ads"</span>, <span class="ts">"GA4"</span>, <span class="ts">"GPT-4"</span>],</p>
+                  <p>&nbsp;&nbsp;superpower: <span class="ts">"Turning $1 into $7 in ad spend"</span>,</p>
+                  <p>&nbsp;&nbsp;mantra: <span class="ts">"Data is the new intuition"</span>,</p>
+                  <p>&nbsp;&nbsp;status: <span class="ts">"Scaling something"</span></p>
+                  <p>};</p>
+                </div>
+              </div>
+              <div class="back-links">
+                <a href="#" class="back-link">Twitter ↗</a>
+                <a href="#" class="back-link">LinkedIn ↗</a>
+                <a href="#" class="back-link">Newsletter ↗</a>
+              </div>
+              <div class="arch-flip-hint">[ click to flip back ]</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- ARCHITECT 4 -->
+        <div class="arch-card" data-reveal data-reveal-delay="160">
+          <div class="arch-card-3d">
+            <div class="arch-card-front">
+              <div class="arch-img-wrap">
+                <div class="arch-img-placeholder arch-img-placeholder--mixed">
+                  <span class="arch-initials">EC</span>
+                  <div class="arch-img-particles"></div>
+                </div>
+                <div class="arch-img-overlay"></div>
+                <div class="arch-status-badge arch-status-badge--away">
+                  <span class="status-dot" style="background:#febc2e;box-shadow:0 0 8px #febc2e80;"></span>
+                  DEEP WORK
+                </div>
+              </div>
+              <div class="arch-info">
+                <div class="arch-code">ARCH–004</div>
+                <h3>Elena Cruz</h3>
+                <p class="arch-role">Content Strategist · Social Architect</p>
+                <p class="arch-bio">Elena crafts the narratives that make brands unforgettable. Social strategies, content frameworks, and stories that resonate.</p>
+                <div class="arch-skills">
+                  <div class="skill-bar">
+                    <span class="skill-label">Content Strategy</span>
+                    <div class="skill-track"><div class="skill-fill" data-width="96"></div></div>
+                  </div>
+                  <div class="skill-bar">
+                    <span class="skill-label">Social Media</span>
+                    <div class="skill-track"><div class="skill-fill" data-width="93"></div></div>
+                  </div>
+                  <div class="skill-bar">
+                    <span class="skill-label">Copywriting</span>
+                    <div class="skill-track"><div class="skill-fill" data-width="89"></div></div>
+                  </div>
+                </div>
+                <div class="arch-tags">
+                  <span>Copy</span><span>Social</span><span>Strategy</span><span>Video</span>
+                </div>
+                <div class="arch-flip-hint">[ click to flip ]</div>
+              </div>
+            </div>
+            <div class="arch-card-back">
+              <div class="back-terminal">
+                <div class="back-term-header">
+                  <span class="t-dot t-red"></span>
+                  <span class="t-dot t-yellow"></span>
+                  <span class="t-dot t-green"></span>
+                  <span class="back-term-title">elena.profile</span>
+                </div>
+                <div class="back-term-body">
+                  <p><span class="tc">const</span> elena = {</p>
+                  <p>&nbsp;&nbsp;missions: <span class="tn">44</span>,</p>
+                  <p>&nbsp;&nbsp;specialty: <span class="ts">"content architecture"</span>,</p>
+                  <p>&nbsp;&nbsp;platforms: [<span class="ts">"IG"</span>, <span class="ts">"TikTok"</span>, <span class="ts">"LinkedIn"</span>],</p>
+                  <p>&nbsp;&nbsp;superpower: <span class="ts">"Making brands go viral on purpose"</span>,</p>
+                  <p>&nbsp;&nbsp;weakness: <span class="ts">"Matcha lattes"</span>,</p>
+                  <p>&nbsp;&nbsp;status: <span class="ts">"Writing something brilliant"</span></p>
+                  <p>};</p>
+                </div>
+              </div>
+              <div class="back-links">
+                <a href="#" class="back-link">Instagram ↗</a>
+                <a href="#" class="back-link">LinkedIn ↗</a>
+                <a href="#" class="back-link">Blog ↗</a>
+              </div>
+              <div class="arch-flip-hint">[ click to flip back ]</div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- CTA SECTION -->
+  <section class="arch-cta-section">
+    <div class="container">
+      <div class="arch-cta-inner" data-reveal>
+        <div class="arch-cta-orb"></div>
+        <p class="eyebrow">Join The Network</p>
+        <h2>Want to Work<br /><em>With These Minds?</em></h2>
+        <p class="body-text" style="text-align:center;margin:0 auto 2rem;">Every mission is powered by this collective intelligence. Tell us what you're building and we'll assemble the perfect team.</p>
+        <a href="index.html#contact" class="btn-primary">Transmit Your Mission</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer id="footer">
+    <div class="container">
+      <div class="footer-inner">
+        <div class="footer-brand">
+          <a href="index.html" class="nav-logo">
+            <div class="logo-mark">V</div>
+            <span>VELORA</span>
+          </a>
+          <p>Digital intelligence.<br />Built for your growth.</p>
+        </div>
+        <div class="footer-links">
+          <a href="index.html#capabilities">Capabilities</a>
+          <a href="index.html#missions">Missions</a>
+          <a href="index.html#why-velora">Why Velora</a>
+          <a href="architects.html">The Architects</a>
+          <a href="index.html#contact">Start Mission</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 Velora. All rights reserved.</p>
+        <div class="footer-status">
+          <span class="status-dot status-dot--active"></span>
+          All systems operational
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="architects.js"></script>
+</body>
+</html>
